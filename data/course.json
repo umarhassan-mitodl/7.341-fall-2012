@@ -1,0 +1,57 @@
+{
+  "term": "Fall",
+  "year": "2012",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Biological Engineering",
+      "Biotechnology"
+    ],
+    [
+      "Science",
+      "Biology",
+      "Microbiology"
+    ],
+    [
+      "Engineering",
+      "Biological Engineering",
+      "Biomaterials"
+    ],
+    [
+      "Science",
+      "Biology",
+      "Molecular Biology"
+    ]
+  ],
+  "legacy_uid": "6df02459-cc34-4a60-b3d1-6232d30145e9",
+  "instructors": {
+    "content": [
+      "aceb9e92-5159-44ae-4975-105c1f8c6cec",
+      "9295e560-4039-fd9b-a431-2bf6048136b2"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "bc36333a-1d39-dd12-3eb5-352e4fba98ae",
+    "website": "7-341-harnessing-the-biosphere-natural-products-and-biotechnology-fall-2012"
+  },
+  "course_title": "Harnessing the Biosphere: Natural Products and Biotechnology",
+  "course_description": "What do the organisms of the biosphere, specifically microorganisms, have to offer to biotechnological endeavors? In this course we will focus on the production of biomolecules using microbial systems. We will discuss potential growth substrates (such as agricultural waste and carbon dioxide) that can be used and learn about both established and cutting-edge manipulation techniques in the field of synthetic biology. We will also cover the production of biofuels, bioplastics, amino acids (e.g. lysine), food additives (e.g. monosodium glutamate, MSG), specialty chemicals (e.g. succinate), and biopharmaceuticals (e.g. plasmids for gene therapy).\n\nThis course is one of many {{% resource_link \"9cfb2954-b41a-4839-83a5-c7b476de1e9d\" \"Advanced Undergraduate Seminars\" %}} offered by the Biology Department at MIT. These seminars are tailored for students with an interest in using primary research literature to discuss and learn about current biological research in a highly interactive setting. Many instructors of the Advanced Undergraduate Seminars are postdoctoral scientists with a strong interest in teaching.\n",
+  "department_numbers": [
+    "7"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "7.341",
+  "course_image_thumbnail": {
+    "content": "3a495877-0593-5a37-7649-60e31f520c56",
+    "website": "7-341-harnessing-the-biosphere-natural-products-and-biotechnology-fall-2012"
+  },
+  "learning_resource_types": [],
+  "site_uid": "6244edff-5006-4eec-8962-dee80ca0642e",
+  "site_short_id": "7.341-fall-2012",
+  "site_url_path": "courses/7-341-harnessing-the-biosphere-natural-products-and-biotechnology-fall-2012",
+  "title": "Course Metadata"
+}
